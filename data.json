@@ -1,0 +1,182 @@
+{
+  "events": [
+    {
+      "id": "c9337cd2-0710-439e-bb3a-7a56265056ca",
+      "title": "The Big Bang - Universe Created",
+      "start": -13700000000,
+      "end": null,
+      "description": "The universe was created approximately 13.7 billion years ago in an explosion scientists call the Big Bang. The early universe was tiny and fantastically hot, expanding faster than the speed of light for a trillionth of a second before slowing to its current rate of expansion.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "f0a8c2de-a010-49d9-8f45-42d28e4d4fb0",
+      "title": "Milky Way Galaxy Forms",
+      "start": -13200000000,
+      "end": null,
+      "description": "Our galaxy, the Milky Way, formed about 13.2 billion years ago. After about one billion years following the Big Bang, huge clouds of hydrogen and helium began to collapse, eventually creating hundreds of billions of stars gathered in galaxies.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "f31e6c2d-fd0e-4480-acad-b8415ea509d1",
+      "title": "Solar System Forms",
+      "start": -4500000000,
+      "end": null,
+      "description": "Our solar system, including the sun and planets, was created about 4.5 billion years ago from the collapse of a huge cloud of gas and dust particles. The sun formed from more than 99 percent of this material, while the remaining matter eventually formed the planets through gravitational attraction.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "34fb7c62-9471-4205-9a34-a50bd7d50c5c",
+      "title": "First Life on Earth - Single-Celled Organisms",
+      "start": -3800000000,
+      "end": null,
+      "description": "The first living organisms appeared on Earth approximately 3.8 billion years ago as single-celled organisms. These earliest life forms probably evolved deep within the seas around volcanic vents, where chemical reactions powered by volcanic heat led to the formation of complex chemicals that created the first living organisms.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "1503e384-16b2-42ed-b1a7-0f9b9c46cfc5",
+      "title": "Photosynthesis Begins",
+      "start": -3500000000,
+      "end": null,
+      "description": "Single-celled organisms began to photosynthesize about 3.5 billion years ago, getting energy directly from sunlight. These photosynthesizing organisms breathed in carbon dioxide and breathed out oxygen, gradually increasing the amount of oxygen in Earth's atmosphere and fundamentally shaping the planet's environment.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "8c76eaa6-321f-46b3-ba0f-7d7af766bb89",
+      "title": "First Eukaryotic Cells",
+      "start": -2000000000,
+      "end": null,
+      "description": "Around 2 billion years ago, eukaryotic cells appeared - more complex cells containing a nucleus that held genetic information. These cells could use oxygen to produce energy, representing a major evolutionary advancement in the complexity of life.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "09573370-4f7c-4c6b-832b-35f18ec759ac",
+      "title": "First Multi-Celled Organisms",
+      "start": -1500000000,
+      "end": null,
+      "description": "About 1.5 billion years ago, the first multi-celled organisms appeared, made up of many individual eukaryotic cells working together. Large, multi-celled organisms eventually colonized the land in the form of fungi, plants, and animals.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "b28f1a1c-df94-496a-8d4c-700fdcc1c1e6",
+      "title": "First Dinosaurs",
+      "start": -200000000,
+      "end": null,
+      "description": "The first dinosaurs appeared approximately 200 million years ago. These reptiles became the dominant land-based animals for over 135 million years before their extinction.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "b13b8a1b-ad4d-4f0a-95a8-d4bc6fa6320a",
+      "title": "Dinosaur Extinction and Rise of Mammals",
+      "start": -65000000,
+      "end": null,
+      "description": "About 65 million years ago, most dinosaurs died off, probably due to a catastrophic meteorite impact that changed the environment. First mammals appeared and began to flourish in their place. Mammals are warm-blooded, fur-bearing animals that nourish their young in mothers' wombs and feed infants with milk.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "227e4041-cf99-47f9-ac16-b9cd78c24dcb",
+      "title": "First Hominins Appear in Africa",
+      "start": -6000000,
+      "end": null,
+      "description": "The first hominins (human ancestors) appeared about 6 million years ago in Africa. What distinguished them from other great apes was their ability to stand upright. They came from a family of primates called the great apes (hominidae), and their brains were about the size of modern chimpanzees.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "88c64443-82c0-4d84-9885-d6e3065e1e18",
+      "title": "Homo Erectus Migrates Out of Africa",
+      "start": -1800000,
+      "end": null,
+      "description": "Beginning approximately 1.8 million years ago, some hominins from the species <i>Homo erectus</i> migrated out of Africa. They moved along the warmer southern edge of Eurasia, from Europe to China, and over the next 2 million years, new species of hominins with larger brains appeared in this region.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "e6f90daa-4f97-4793-a2f5-953e208227fe",
+      "title": "Early Evidence of Fire Use in Africa",
+      "start": -1400000,
+      "end": null,
+      "description": "Some evidence suggests that hominins living in Africa were using fire as early as 1.4 million years ago. Fire would have provided warmth, protection, and the ability to cook food, representing a significant technological advancement.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    },
+    {
+      "id": "6aae743d-7b91-48cc-ae1c-edd3590fb34d",
+      "title": "Neanderthals Appear and Fire Use in China",
+      "start": -500000,
+      "end": null,
+      "description": "The first Neanderthals appeared in Europe approximately 500,000 years ago. Strong evidence also shows fire use by hominins living in China at this time. Neanderthals were one of several hominin species with larger brains that flourished during this period.",
+      "themeIds": [
+        "t2"
+      ],
+      "images": [],
+      "videoUrl": ""
+    }
+  ],
+  "themes": [
+    {
+      "id": "t1",
+      "name": "Political",
+      "color": "#FF6B6B"
+    },
+    {
+      "id": "t2",
+      "name": "Scientific",
+      "color": "#4ECDC4"
+    },
+    {
+      "id": "t3",
+      "name": "Cultural",
+      "color": "#BB8FCE"
+    }
+  ],
+  "settings": {
+    "zoom": 2.3655824937218868e-8,
+    "offset": 573.4532123017127,
+    "isDarkMode": true
+  }
+}
